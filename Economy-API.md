@@ -58,3 +58,9 @@ Be advised, that item economies linked to the same item will quietly replace eac
 ### OfferModifiers
 Offer Modifiers will change the Item offered by the Item Economy. This can be anything. Amazia provides the following modifier types:
 * EnchantmentModifier
+* DieItemModifier
+* ItemReselector (change Item, eg. wool color)
+* PotionEffectModifier
+* BuyModifier (for sell only, buy only);
+
+In order to add a modifier to a trade use the "modify" function of the "ItemEconomy".
