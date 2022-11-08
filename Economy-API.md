@@ -69,4 +69,5 @@ In order to add a modifier to a trade use the "modify" function of the "ItemEcon
 The offer finalizer is used to change the the offer right before it is sent to the client. In contrast to the Offer Modifier, this happens every time the trade is sent. Amazia provides finalizers:
 * SuspiciousStewFinalizer
 * MapFinalModifer
+
 Available in ``AmaziaFinalModifiers``. In order to register a finalizer to an ``ItemEconomy`` use the ``finalize`` method.
