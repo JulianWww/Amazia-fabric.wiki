@@ -31,7 +31,7 @@ public class MyModProfessions {
 }
 ```
 
-## Item Economy
+### Item Economy
 The item economy is the hart of the trading system. It represents a trade the Merchants can make. To add any Trade to the economy, a new Item Economy must be added. A new item economy can be registered as follows:
 ```Java
 public class MyModItemEconomies {
